@@ -1,0 +1,58 @@
+/* ====== Navbar Styles ====== */
+
+.topbar {
+  height: 60px;
+  background: #0d47a1; /* Dark blue topbar */
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Left section */
+.topbar .left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.topbar .logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.topbar .tag {
+  font-size: 14px;
+  font-weight: 400;
+  color: #e0e0e0;
+}
+
+/* Right section */
+.topbar .right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Buttons */
+.topbar .topbtn {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.4);
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.topbar .topbtn:hover {
+  background: rgba(255,255,255,0.2);
+  border-color: #fff;
+}

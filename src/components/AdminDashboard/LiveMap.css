@@ -1,0 +1,79 @@
+/* ====== LiveMap Styles ====== */
+
+.livemap {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  height: 100%;
+}
+
+/* Header above the graph */
+.livemap-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  color: #333;
+}
+
+.livemap-header .hint {
+  font-size: 13px;
+  color: #777;
+}
+
+/* SVG wrapper */
+.svg-wrap {
+  flex: 1;
+  background: #f5f7fb; /* light grey background behind the grid */
+  border-radius: 8px;
+  padding: 10px;
+  overflow: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.svg-wrap svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Action panel that opens when a line is selected */
+.line-actions {
+  margin-top: 10px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #fdfdfd;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.actions-row {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.line-actions .btn {
+  background: #0d47a1;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.line-actions .btn:hover {
+  background: #1565c0;
+}
+
+/* Text hints */
+.hint {
+  font-size: 13px;
+  color: #777;
+}

@@ -1,0 +1,4 @@
+.analytics-page h2 { margin-top: 12px; color:#dffcf1; }
+.cards-grid { display:flex; gap:12px; margin-top:12px; }
+.chart-card { flex:1; padding:12px; }
+.report-actions { margin-top:12px; display:flex; gap:8px; padding:12px; }

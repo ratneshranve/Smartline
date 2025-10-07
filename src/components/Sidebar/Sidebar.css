@@ -1,0 +1,38 @@
+.sidebar.card {
+  width: 230px;
+  background: #1a237e !important;  /* force dark background */
+  color: #fff !important;
+  min-height: 100vh;
+  padding: 20px 15px;
+  border-radius: 0;  /* card ki default rounded corner remove */
+  box-shadow: none;  /* card ka default shadow hata do */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sidebar .link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 12px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.sidebar .link:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.sidebar-footer {
+  font-size: 13px;
+  color: #ccc;
+  margin-top: 20px;
+}

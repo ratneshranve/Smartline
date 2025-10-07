@@ -1,0 +1,99 @@
+.alerts-feed {
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px 30px 28px 30px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;           /* More gap between inner content */
+  width: 100%;
+  max-width: 480px;    /* Adjust if needed */
+  margin: 0 auto;      /* Center if not in sidebar */
+  margin-bottom: 32px; /* Space from elements below */
+  box-sizing: border-box;
+}
+
+.alerts-feed h2 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 20px 0;
+  color: #1644a3;
+  border-bottom: 2px solid #aac6f6;
+  padding-bottom: 12px;
+}
+
+.alerts-feed ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;        /* Space between alerts */
+  width: 100%;
+}
+
+.alert-item {
+  background: #f8faff;
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: 0 2px 10px rgba(31,72,151,0.07);
+  transition: transform 0.18s, background 0.15s;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 0;    /* Prevent extra stacking */
+}
+
+.alert-item:hover {
+  transform: translateY(-3px) scale(1.02);
+  background: #eaf2ff;
+}
+
+.alert-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 9px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.alert-line {
+  color: #16305f;
+}
+
+.alert-time {
+  font-size: 13px;
+  color: #448;
+}
+
+/* Severity based styling */
+.alert-item.critical {
+  border-left: 5px solid #ff4c4c; /* red */
+}
+.alert-item.warning {
+  border-left: 5px solid #ffb84d; /* orange */
+}
+.alert-item.info {
+  border-left: 5px solid #1e88e5; /* blue */
+}
+
+.alerts-feed p {
+  margin: 0;
+  font-size: 14px;
+  color: #465;
+}
+
+.alerts-feed > p {
+  text-align: center;
+  color: #466;
+  background: #eaf3fa;
+  padding: 13px;
+  border-radius: 10px;
+}
+
+/* Separation from other dashboard cards/components */
+@media (min-width: 700px) {
+  .alerts-feed {
+    margin-top: 32px; /* Space above feed when in column layouts */
+  }
+}
